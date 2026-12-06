@@ -1,0 +1,10 @@
+NORTHWIND OFFICE SUPPLY
+Invoice #: INV-5001
+Date: 2026-11-02
+PO Number: PO-1001
+
+Item                         Qty    Price
+Printer paper (case)          50    30.00
+Toner cartridges              10   100.00
+
+TOTAL DUE: $2,500.00 CAD

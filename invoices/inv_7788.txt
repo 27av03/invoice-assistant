@@ -1,0 +1,11 @@
+Maple Cloud Services Inc.
+---------------------------------
+Bill to: Accounts Payable
+Invoice ID      INV-7788
+Issued          November 5, 2026
+Your reference  PO-1002
+
+Cloud hosting - November        6,000.00
+Additional storage                300.00
+
+Amount payable (CAD): 6,300.00
